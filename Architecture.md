@@ -1,3 +1,5 @@
+![Architecture](https://github.com/mlapid-ya/hft-simulation/blob/main/docs/Architecture.svg)
+
 # Redis
 
 ## Redis Producer
